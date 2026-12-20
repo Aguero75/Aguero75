@@ -1,8 +1,8 @@
 <h1 align="center">Hi there, I'm Tony Chikezie 👋</h1>
-<h3 Web Developer | React.js , Next.js & PHP </h3>
+<h3> Web Developer | React.js , Next.js & PHP </h3>
 
 <p align="center">
-  <a href="https://portfolio-93eq.vercel.app/" target="_blank">
+  <a href="https://nextportfolio-lilac-chi.vercel.app" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-Visit-2ea44f?style=for-the-badge" alt="Portfolio" />
   </a>
   <a href="https://www.linkedin.com/in/tony-chikezie-454b4b336" target="_blank">
