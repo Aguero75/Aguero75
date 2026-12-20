@@ -1,5 +1,5 @@
 <h1 align="center">Hi there, I'm Tony Chikezie 👋</h1>
-<h3 align="center">Frontend Developer | React.js & Next.js</h3>
+<h3 Web Developer | React.js , Next.js & PHP </h3>
 
 <p align="center">
   <a href="https://portfolio-93eq.vercel.app/" target="_blank">
@@ -15,7 +15,7 @@
 ### 🚀 About Me
 
 - 🌍 Based in Nigeria
-- 💻 I build clean, responsive web apps with **React** and **Next.js**
+- 💻 I build clean, responsive web apps with **React** , **Next.js** & **PHP**
 - 🛠️ I enjoy turning ideas into fast, functional, and good-looking products
 - 📚 Always learning — currently sharpening my TypeScript and full-stack skills
 - 🤝 Open to collaborating on frontend and web projects
